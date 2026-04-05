@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "allowImportingTsExtensions": true,
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "useDefineForClassFields": true,
+    "baseUrl": ".",
+    "paths": {
+      "@vibe-slides/brand": ["packages/brand/src/index.ts"],
+      "@vibe-slides/sdk": ["packages/sdk/src/index.ts"],
+      "@vibe-slides/ui": ["packages/ui/src/index.ts"],
+      "@vibe-slides/deck-engine": ["packages/deck-engine/src/index.ts"],
+      "@vibe-slides/realtime-browser": ["packages/realtime-browser/src/index.ts"],
+      "@vibe-slides/realtime-server": ["packages/realtime-server/src/index.ts"]
+    }
+  }
+}

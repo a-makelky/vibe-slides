@@ -1,0 +1,34 @@
+{
+  "name": "vibe-slides",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Open-source presentation software built around Slidev with realtime voice editing and presentation control.",
+  "license": "MIT",
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev:studio --",
+    "dev:full": "node --env-file-if-exists=.env.local --env-file-if-exists=.env scripts/dev.mjs",
+    "dev:lab": "node --env-file-if-exists=.env.local --env-file-if-exists=.env scripts/dev.mjs examples/voice-lab/slides.md 3040",
+    "dev:deck": "slidev examples/basic-deck/slides.md",
+    "dev:deck:lab": "slidev examples/voice-lab/slides.md --port 3040",
+    "dev:server": "node --env-file-if-exists=.env.local --env-file-if-exists=.env packages/realtime-server/src/server.ts",
+    "dev:studio": "npm run dev --workspace @vibe-slides/studio --",
+    "build:deck": "slidev build examples/basic-deck/slides.md --out dist/deck",
+    "build:deck:lab": "slidev build examples/voice-lab/slides.md --out dist/deck-lab",
+    "export:deck": "slidev export examples/basic-deck/slides.md",
+    "build": "npm run --workspace @vibe-slides/studio build",
+    "typecheck": "npm run --workspace @vibe-slides/studio typecheck"
+  },
+  "devDependencies": {
+    "@slidev/cli": "^52.0.0",
+    "@slidev/theme-default": "^0.25.0"
+  },
+  "engines": {
+    "node": ">=22.0.0",
+    "npm": ">=10.0.0"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "slidev-addon-vibe-slides",
+  "version": "0.1.0",
+  "private": true,
+  "keywords": [
+    "slidev-addon",
+    "slidev"
+  ],
+  "engines": {
+    "slidev": ">=52.0.0"
+  }
+}
+
